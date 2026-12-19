@@ -1,0 +1,27 @@
+[
+  {
+    "family": "Figtree",
+    "css_source": "https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap",
+    "status": "downloaded"
+  },
+  {
+    "family": "EB Garamond",
+    "css_source": "https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;1,400&display=swap",
+    "status": "downloaded"
+  },
+  {
+    "family": "Anton",
+    "css_source": "https://fonts.googleapis.com/css2?family=Anton&display=swap",
+    "status": "downloaded"
+  },
+  {
+    "family": "Hanken Grotesk",
+    "css_source": "https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap",
+    "status": "downloaded"
+  },
+  {
+    "family": "Space Mono",
+    "css_source": "https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap",
+    "status": "downloaded"
+  }
+]

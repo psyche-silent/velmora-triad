@@ -1,0 +1,74 @@
+[
+  {
+    "viewport": "1440x1000",
+    "overflow": false
+  },
+  {
+    "viewport": "1024x900",
+    "overflow": false
+  },
+  {
+    "viewport": "768x1024",
+    "overflow": false
+  },
+  {
+    "viewport": "390x844",
+    "overflow": false
+  },
+  {
+    "viewport": "320x740",
+    "overflow": false
+  },
+  {
+    "cta": true
+  },
+  {
+    "calculation": {
+      "clay": "7.5 kg",
+      "revenue": "£600.00",
+      "end": "Wrap up at 02:30 (+1 day). Firing and collection happen separately."
+    }
+  },
+  {
+    "textSafe": true
+  },
+  {
+    "download": "fieldnote-studio-sheet.txt",
+    "downloadCorrect": true
+  },
+  {
+    "invalidSeatsRejected": true
+  },
+  {
+    "blankNameRejected": true
+  },
+  {
+    "faq": "All four open and close"
+  },
+  {
+    "keyboardFirstFocus": "Skip to content",
+    "focusOutline": "solid"
+  },
+  {
+    "skipLink": true
+  },
+  {
+    "keyboardFaq": true
+  },
+  {
+    "reducedMotion": "auto"
+  },
+  {
+    "equivalent200PercentReflow": true
+  },
+  {
+    "noJS": {
+      "heading": "A little structure.\nMore room to make.",
+      "notice": "JavaScript is off. The example plan below is still readable. Enable JavaScript to calculate and download your own workshop plan.",
+      "disabled": true
+    }
+  },
+  {
+    "errors": []
+  }
+]

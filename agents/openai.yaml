@@ -1,0 +1,4 @@
+interface:
+  display_name: "Velmora Triad"
+  short_description: "Build expressive landing pages in three design themes"
+  default_prompt: "Use $velmora-triad to build a responsive landing page with original business-specific branding and purposeful motion."

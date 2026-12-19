@@ -1,0 +1,11 @@
+{
+  "name": "velmora-triad",
+  "version": "1.0.0",
+  "description": "A reusable skill for expressive, responsive business landing pages.",
+  "private": false,
+  "license": "MIT",
+  "scripts": {
+    "preview": "python3 -m http.server 8768",
+    "check": "node scripts/check-examples.cjs"
+  }
+}

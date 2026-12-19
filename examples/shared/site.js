@@ -1,0 +1,13 @@
+const menu=document.querySelector('.menu'),links=document.querySelector('.links');
+function closeMenu(){menu.setAttribute('aria-expanded','false');links.classList.remove('open')}
+menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));links.classList.toggle('open',open)});
+links.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open')){closeMenu();menu.focus()}});
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+if('IntersectionObserver'in window&&!reduced.matches){const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(e=>observer.observe(e));document.documentElement.classList.add('js-reveal')}
+const art=document.querySelector('.hero-art'),pause=document.querySelector('[data-pause]');
+pause.addEventListener('click',()=>{const paused=art.classList.toggle('paused');pause.textContent=paused?'Resume motion':'Pause motion';pause.setAttribute('aria-pressed',String(paused))});
+document.querySelector('[data-compose]').addEventListener('click',e=>{const composed=art.classList.toggle('is-composed');e.currentTarget.textContent=composed?'Reset composition ↺':'Compose a page ↗';e.currentTarget.setAttribute('aria-pressed',String(composed));document.querySelector('#art-status').textContent=composed?'Three directions. One considered system.':'A shared foundation. Three distinct expressions.'});
+const descriptions={silken:['Thoughtful by design.','A calm editorial direction.'],volt:['MAKE YOUR MARK.','A bold graphic direction.'],fusion:['A little calm. A little spark.','An editorial and graphic blend.']};
+document.querySelectorAll('[data-theme]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-theme]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));const preview=document.querySelector('.preview');preview.dataset.look=b.dataset.theme;preview.querySelector('h3').textContent=descriptions[b.dataset.theme][0];document.querySelector('#preview-status').textContent=descriptions[b.dataset.theme][1]}));
+let pending=false;function progress(){const max=document.documentElement.scrollHeight-innerHeight;document.querySelector('.progress').style.transform=`scaleX(${max>0?scrollY/max:0})`;pending=false}addEventListener('scroll',()=>{if(!pending){pending=true;requestAnimationFrame(progress)}},{passive:true});progress();
